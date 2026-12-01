@@ -1,9 +1,10 @@
 # Зависимости веб-сервиса (их ставит Dockerfile). Версии проверены вместе.
 # PyTorch ставится отдельно, версией для CPU:
-#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   python -m pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
 pandas==3.0.5
 numpy==2.5.3
 openpyxl==3.1.5
+xlrd==2.0.2
 pymorphy3==2.0.6
 scikit-learn==1.9.1
 scipy==1.18.1

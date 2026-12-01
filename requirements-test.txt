@@ -1,0 +1,5 @@
+# Зависимости приложения, метрик и тестов.
+# Сначала установите PyTorch для CPU по инструкции из README.
+-r requirements-app.txt
+gensim==4.4.0
+pytest==9.2.0

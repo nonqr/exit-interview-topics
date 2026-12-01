@@ -1,16 +1,5 @@
-# Всё для разработки: веб-сервис, эксперименты, ноутбуки, тесты.
-# PyTorch для CPU ставьте заранее, иначе pip скачает версию с CUDA (несколько ГБ):
-#   pip install torch --index-url https://download.pytorch.org/whl/cpu
--r requirements-app.txt
-
-# Эксперименты и метрики
-gensim>=4.3
-
-# Ноутбуки
-jupyter>=1.0
-
-# Публикация на Hugging Face Spaces
-huggingface_hub>=1.0
-
-# Тесты
-pytest>=8.0
+# Полное окружение разработки с ноутбуками и публикацией.
+# Сначала установите PyTorch для CPU по инструкции из README.
+-r requirements-test.txt
+jupyter==1.1.1
+huggingface_hub==2.5.0

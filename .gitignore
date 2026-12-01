@@ -3,6 +3,9 @@ __pycache__/
 .venv/
 venv/
 .env
+.env.*
+!.env.example
+.streamlit/secrets.toml
 .ipynb_checkpoints/
 .pytest_cache/
 .idea/
